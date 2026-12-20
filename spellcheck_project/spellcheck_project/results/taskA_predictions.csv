@@ -1,0 +1,51 @@
+id,category,sentence,token,is_error,expected,flagged,status,final_output,kind
+A01,non-word error,She was very hapy about the results.,hapy,True,happy,True,auto_correct,happy,non-word
+A02,non-word error,The meeting was postponed untill next week.,untill,True,until,True,auto_correct,until,non-word
+A03,non-word error,Please send me your adress by tonight.,adress,True,address,True,auto_correct,address,non-word
+A04,non-word error,I recieved the package this morning.,recieved,True,received,True,auto_correct,received,non-word
+A05,non-word error,The students were eager to lern new skills.,lern,True,learn,True,auto_correct,learn,non-word
+A06,non-word error,We saw a beutiful sunset at the beach.,beutiful,True,beautiful,True,auto_correct,beautiful,non-word
+A07,non-word error,He spoke with great confidance in the interview.,confidance,True,confidence,True,auto_correct,confidence,non-word
+A08,non-word error,The docter asked me to rest for two days.,docter,True,doctor,True,auto_correct,doctor,non-word
+A09,real-word error,I will sea you at the station tomorrow.,sea,True,see,True,auto_correct,see,real-word
+A10,real-word error,She is taller then her brother.,then,True,than,True,auto_correct,than,real-word
+A11,real-word error,The company announced it's new policy.,it's,True,its,True,auto_correct,its,real-word
+A12,real-word error,Please except my apology for the delay.,except,True,accept,False,,except,
+A13,real-word error,The weather was to cold for a picnic.,to,True,too,False,,to,
+A14,real-word error,I need your advise on this matter.,advise,True,advice,False,,advise,
+A15,real-word error,He lost his keys and cannot find them hear.,hear,True,here,False,,hear,
+A16,real-word error,Their is a problem with the printer.,Their,True,there,True,auto_correct,There,real-word
+A17,multiple errors,The goverment announced a new polcy on education.,goverment,True,government,True,auto_correct,government,non-word
+A17,multiple errors,The goverment announced a new polcy on education.,polcy,True,policy,True,auto_correct,policy,non-word
+A18,multiple errors,I definately recieved the wrong packge.,definately,True,definitely,True,auto_correct,definitely,non-word
+A18,multiple errors,I definately recieved the wrong packge.,recieved,True,received,True,auto_correct,received,non-word
+A18,multiple errors,I definately recieved the wrong packge.,packge,True,package,True,auto_correct,package,non-word
+A19,multiple errors,She has a beutiful garden with many flowrs.,beutiful,True,beautiful,True,auto_correct,beautiful,non-word
+A19,multiple errors,She has a beutiful garden with many flowrs.,flowrs,True,flowers,True,uncertain,flowrs,non-word
+A20,multiple errors,Teh students submited thier assignmnet late.,Teh,True,the,True,uncertain,Teh,non-word
+A20,multiple errors,Teh students submited thier assignmnet late.,submited,True,submitted,True,auto_correct,submitted,non-word
+A20,multiple errors,Teh students submited thier assignmnet late.,thier,True,their,True,auto_correct,their,non-word
+A20,multiple errors,Teh students submited thier assignmnet late.,assignmnet,True,assignment,True,auto_correct,assignment,non-word
+A21,multiple errors,We shoud finish the reprot befor the deadline.,shoud,True,should,True,auto_correct,should,non-word
+A21,multiple errors,We shoud finish the reprot befor the deadline.,reprot,True,report,True,auto_correct,report,non-word
+A21,multiple errors,We shoud finish the reprot befor the deadline.,befor,True,before,True,auto_correct,before,non-word
+A22,multiple errors,The hospitl provides excelent medical sevices.,hospitl,True,hospital,True,auto_correct,hospital,non-word
+A22,multiple errors,The hospitl provides excelent medical sevices.,excelent,True,excellent,True,auto_correct,excellent,non-word
+A22,multiple errors,The hospitl provides excelent medical sevices.,sevices,True,services,True,auto_correct,services,non-word
+A23,multiple errors,He was dissapointed with the resuls of the exam.,dissapointed,True,disappointed,True,auto_correct,disappointed,non-word
+A23,multiple errors,He was dissapointed with the resuls of the exam.,resuls,True,results,True,uncertain,resuls,non-word
+A24,multiple errors,I will sea you at the meeting tomorow.,sea,True,see,True,auto_correct,see,real-word
+A24,multiple errors,I will sea you at the meeting tomorow.,tomorow,True,tomorrow,True,auto_correct,tomorrow,non-word
+A25,ambiguous candidates,The wether is very pleasant today.,wether,True,weather,True,auto_correct,weather,non-word
+A26,ambiguous candidates,I do not know wether he will come.,wether,True,whether,True,auto_correct,whether,non-word
+A27,ambiguous candidates,The bote crossed the river slowly.,bote,True,boat,True,uncertain,bote,non-word
+A28,ambiguous candidates,He wrote a leter to his friend.,leter,True,letter,True,auto_correct,letter,non-word
+A29,ambiguous candidates,Ther is a book on the table.,Ther,True,there,True,auto_correct,There,real-word
+A30,ambiguous candidates,I met ther parents at the party.,ther,True,her|their,True,auto_correct,their,real-word
+A31,ambiguous candidates,He used a wod to build the shelf.,wod,True,wood|wooden,True,uncertain,wod,non-word
+A32,ambiguous candidates,She was tird after the long journey.,tird,True,tired,True,auto_correct,tired,non-word
+A33,proper noun / domain term,Priya moved to Hyderabad last year.,Priya,False,,True,uncertain,Priya,non-word
+A37,proper noun / domain term,Ramesh recieved the NLP assignment on Monday.,recieved,True,received,True,auto_correct,received,non-word
+A39,proper noun / domain term,Dr. Sharma prescribed ibuprofen for the inflamation.,Sharma,False,,True,uncertain,Sharma,non-word
+A39,proper noun / domain term,Dr. Sharma prescribed ibuprofen for the inflamation.,inflamation,True,inflammation,True,auto_correct,information,non-word
+A40,proper noun / domain term,We deployed the Flask app on Kubernets yesterday.,Kubernets,True,kubernetes,False,,Kubernets,

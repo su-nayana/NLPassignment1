@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Intelligent Explainable Spell Checker</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><h1>Intelligent Spell Checker with Explainable Corrections</h1>
+<p>Non-word + real-word errors · edit-distance / phonetic candidates · n-gram contextual ranking · evidence-based explanations</p></header>
+<main>
+ <section class="card full">
+  <h2>1. Enter text (several sentences allowed)</h2>
+  <textarea id="inp">I recieved the wether report yesterday. I do not know wether he will come. Their going to the market, and I will sea you their tomorow.</textarea>
+  <div class="row"><button class="primary" id="btnCheck">Check spelling</button>
+   <button id="btnEx1">Example: ambiguous</button><button id="btnEx2">Example: names &amp; terms</button>
+   <span class="mut" id="status"></span></div>
+ </section>
+ <section class="card"><h2>2. Original text (errors highlighted – click a word)</h2>
+  <div class="legend"><span><i style="background:#d92d20"></i>non-word</span><span><i style="background:#b54708"></i>real-word (context)</span>
+  <span><i style="background:#6941c6"></i>uncertain – original kept</span><span><i style="background:#067647"></i>fixed</span></div>
+  <div class="view" id="orig"></div></section>
+ <section class="card"><h2>3. Corrected text (updates as you decide)</h2>
+  <div class="view" id="corr"></div>
+  <div class="row"><button id="btnAll">Accept all suggestions</button><button id="btnNone">Reject all</button>
+  <button class="primary" id="btnFinal">Finalize (print to terminal)</button></div><div class="mut" id="finalMsg"></div></section>
+ <section class="card full" id="panel" hidden>
+  <h2>4. Candidates, ranking scores and explanation for “<span id="pWord"></span>”</h2>
+  <div class="row"><span id="pKind" class="pill"></span><span id="pStatus" class="pill"></span>
+   <span class="mut">Confidence:</span><span id="pConf" class="pill"></span></div>
+  <table><thead><tr><th>Candidate</th><th>Edit ops</th><th>Lexical</th><th>Contextual</th><th>Prior</th><th>Final score</th><th></th></tr></thead><tbody id="cands"></tbody></table>
+  <div class="row"><span class="mut">Explanation strategy:</span>
+   <button id="s1">1 · Lexical only</button><button id="s2" class="sel">2 · Lexical + contextual</button></div>
+  <div class="expl" id="expl"></div>
+  <div class="row"><button id="keepOrig">Reject (keep original)</button><span class="mut">Was this explanation helpful / accurate?</span>
+   <button id="fbUp">👍</button><button id="fbDown">👎</button><span class="mut" id="fbMsg"></span></div>
+ </section>
+</main>
+<script src="/static/app.js"></script></body></html>

@@ -1,0 +1,16 @@
+# Common misspellings purged from the vocabulary (web-text corpora contain a few of them).
+# This is a generic list of notorious misspellings, not derived from the evaluation sets.
+alot definately definatly seperate seperately goverment govenment recieve recieved beleive wierd
+untill occured occurence accomodate acommodate neccessary necesary tommorow tomorow tommorrow
+embarass embarrass1 independant existance arguement begining beggining buisness calender
+collegue comming concious dissapear dissapoint enviroment foriegn freind garantee guage
+harrass immediatly intresting knowlege lenght liason lisence maintainence millenium mispell
+noticable occassion persistant posession prefered priviledge publically reccomend recomend
+refered relevent religous remeber resistence responsability rythm sargent succesful sucess
+suprise tendancy thier threshhold truely unforseen unfortunatly wich wether whith writting
+adress alright teh hte taht adn becuase beacuse acheive acheivement agressive apparant
+catagory cemetary commited committment completly definit definitly desparate diffrent
+dilema dissapointed eigth elegent embarassed excellant exilerate extreem finaly fourty
+gaurd grammer happend hieght humerous inconvienient intelligance jewelery knowlegde
+labratory mischevious neice nieghbor ocasion perseverence playwrite pronounciation questionaire
+rediculous reciept speach supercede tounge vaccuum vegtable

@@ -1,0 +1,807 @@
+[
+ {
+  "id": "A01",
+  "category": "non-word error",
+  "text": "She was very hapy about the results.",
+  "gold": "She was very happy about the results.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "hapy",
+    "gold": "happy",
+    "acceptable": [
+     "happy"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A02",
+  "category": "non-word error",
+  "text": "The meeting was postponed untill next week.",
+  "gold": "The meeting was postponed until next week.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "untill",
+    "gold": "until",
+    "acceptable": [
+     "until"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A03",
+  "category": "non-word error",
+  "text": "Please send me your adress by tonight.",
+  "gold": "Please send me your address by tonight.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "adress",
+    "gold": "address",
+    "acceptable": [
+     "address"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A04",
+  "category": "non-word error",
+  "text": "I recieved the package this morning.",
+  "gold": "I received the package this morning.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "recieved",
+    "gold": "received",
+    "acceptable": [
+     "received"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A05",
+  "category": "non-word error",
+  "text": "The students were eager to lern new skills.",
+  "gold": "The students were eager to learn new skills.",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "lern",
+    "gold": "learn",
+    "acceptable": [
+     "learn"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A06",
+  "category": "non-word error",
+  "text": "We saw a beutiful sunset at the beach.",
+  "gold": "We saw a beautiful sunset at the beach.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "beutiful",
+    "gold": "beautiful",
+    "acceptable": [
+     "beautiful"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A07",
+  "category": "non-word error",
+  "text": "He spoke with great confidance in the interview.",
+  "gold": "He spoke with great confidence in the interview.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "confidance",
+    "gold": "confidence",
+    "acceptable": [
+     "confidence"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A08",
+  "category": "non-word error",
+  "text": "The docter asked me to rest for two days.",
+  "gold": "The doctor asked me to rest for two days.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "docter",
+    "gold": "doctor",
+    "acceptable": [
+     "doctor"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A09",
+  "category": "real-word error",
+  "text": "I will sea you at the station tomorrow.",
+  "gold": "I will see you at the station tomorrow.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "sea",
+    "gold": "see",
+    "acceptable": [
+     "see"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A10",
+  "category": "real-word error",
+  "text": "She is taller then her brother.",
+  "gold": "She is taller than her brother.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "then",
+    "gold": "than",
+    "acceptable": [
+     "than"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A11",
+  "category": "real-word error",
+  "text": "The company announced it's new policy.",
+  "gold": "The company announced its new policy.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "it's",
+    "gold": "its",
+    "acceptable": [
+     "its"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A12",
+  "category": "real-word error",
+  "text": "Please except my apology for the delay.",
+  "gold": "Please accept my apology for the delay.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "except",
+    "gold": "accept",
+    "acceptable": [
+     "accept"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A13",
+  "category": "real-word error",
+  "text": "The weather was to cold for a picnic.",
+  "gold": "The weather was too cold for a picnic.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "to",
+    "gold": "too",
+    "acceptable": [
+     "too"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A14",
+  "category": "real-word error",
+  "text": "I need your advise on this matter.",
+  "gold": "I need your advice on this matter.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "advise",
+    "gold": "advice",
+    "acceptable": [
+     "advice"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A15",
+  "category": "real-word error",
+  "text": "He lost his keys and cannot find them hear.",
+  "gold": "He lost his keys and cannot find them here.",
+  "errors": [
+   {
+    "token_index": 8,
+    "original": "hear",
+    "gold": "here",
+    "acceptable": [
+     "here"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A16",
+  "category": "real-word error",
+  "text": "Their is a problem with the printer.",
+  "gold": "There is a problem with the printer.",
+  "errors": [
+   {
+    "token_index": 0,
+    "original": "Their",
+    "gold": "There",
+    "acceptable": [
+     "there"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A17",
+  "category": "multiple errors",
+  "text": "The goverment announced a new polcy on education.",
+  "gold": "The government announced a new policy on education.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "goverment",
+    "gold": "government",
+    "acceptable": [
+     "government"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "polcy",
+    "gold": "policy",
+    "acceptable": [
+     "policy"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A18",
+  "category": "multiple errors",
+  "text": "I definately recieved the wrong packge.",
+  "gold": "I definitely received the wrong package.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "definately",
+    "gold": "definitely",
+    "acceptable": [
+     "definitely"
+    ]
+   },
+   {
+    "token_index": 2,
+    "original": "recieved",
+    "gold": "received",
+    "acceptable": [
+     "received"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "packge",
+    "gold": "package",
+    "acceptable": [
+     "package"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A19",
+  "category": "multiple errors",
+  "text": "She has a beutiful garden with many flowrs.",
+  "gold": "She has a beautiful garden with many flowers.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "beutiful",
+    "gold": "beautiful",
+    "acceptable": [
+     "beautiful"
+    ]
+   },
+   {
+    "token_index": 7,
+    "original": "flowrs",
+    "gold": "flowers",
+    "acceptable": [
+     "flowers"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A20",
+  "category": "multiple errors",
+  "text": "Teh students submited thier assignmnet late.",
+  "gold": "The students submitted their assignment late.",
+  "errors": [
+   {
+    "token_index": 0,
+    "original": "Teh",
+    "gold": "The",
+    "acceptable": [
+     "the"
+    ]
+   },
+   {
+    "token_index": 2,
+    "original": "submited",
+    "gold": "submitted",
+    "acceptable": [
+     "submitted"
+    ]
+   },
+   {
+    "token_index": 3,
+    "original": "thier",
+    "gold": "their",
+    "acceptable": [
+     "their"
+    ]
+   },
+   {
+    "token_index": 4,
+    "original": "assignmnet",
+    "gold": "assignment",
+    "acceptable": [
+     "assignment"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A21",
+  "category": "multiple errors",
+  "text": "We shoud finish the reprot befor the deadline.",
+  "gold": "We should finish the report before the deadline.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "shoud",
+    "gold": "should",
+    "acceptable": [
+     "should"
+    ]
+   },
+   {
+    "token_index": 4,
+    "original": "reprot",
+    "gold": "report",
+    "acceptable": [
+     "report"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "befor",
+    "gold": "before",
+    "acceptable": [
+     "before"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A22",
+  "category": "multiple errors",
+  "text": "The hospitl provides excelent medical sevices.",
+  "gold": "The hospital provides excellent medical services.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "hospitl",
+    "gold": "hospital",
+    "acceptable": [
+     "hospital"
+    ]
+   },
+   {
+    "token_index": 3,
+    "original": "excelent",
+    "gold": "excellent",
+    "acceptable": [
+     "excellent"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "sevices",
+    "gold": "services",
+    "acceptable": [
+     "services"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A23",
+  "category": "multiple errors",
+  "text": "He was dissapointed with the resuls of the exam.",
+  "gold": "He was disappointed with the results of the exam.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "dissapointed",
+    "gold": "disappointed",
+    "acceptable": [
+     "disappointed"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "resuls",
+    "gold": "results",
+    "acceptable": [
+     "results"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A24",
+  "category": "multiple errors",
+  "text": "I will sea you at the meeting tomorow.",
+  "gold": "I will see you at the meeting tomorrow.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "sea",
+    "gold": "see",
+    "acceptable": [
+     "see"
+    ]
+   },
+   {
+    "token_index": 7,
+    "original": "tomorow",
+    "gold": "tomorrow",
+    "acceptable": [
+     "tomorrow"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A25",
+  "category": "ambiguous candidates",
+  "text": "The wether is very pleasant today.",
+  "gold": "The weather is very pleasant today.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "wether",
+    "gold": "weather",
+    "acceptable": [
+     "weather"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A26",
+  "category": "ambiguous candidates",
+  "text": "I do not know wether he will come.",
+  "gold": "I do not know whether he will come.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "wether",
+    "gold": "whether",
+    "acceptable": [
+     "whether"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A27",
+  "category": "ambiguous candidates",
+  "text": "The bote crossed the river slowly.",
+  "gold": "The boat crossed the river slowly.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "bote",
+    "gold": "boat",
+    "acceptable": [
+     "boat"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A28",
+  "category": "ambiguous candidates",
+  "text": "He wrote a leter to his friend.",
+  "gold": "He wrote a letter to his friend.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "leter",
+    "gold": "letter",
+    "acceptable": [
+     "letter"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A29",
+  "category": "ambiguous candidates",
+  "text": "Ther is a book on the table.",
+  "gold": "There is a book on the table.",
+  "errors": [
+   {
+    "token_index": 0,
+    "original": "Ther",
+    "gold": "There",
+    "acceptable": [
+     "there"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A30",
+  "category": "ambiguous candidates",
+  "text": "I met ther parents at the party.",
+  "gold": "I met their parents at the party.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "ther",
+    "gold": "their",
+    "acceptable": [
+     "her",
+     "their"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A31",
+  "category": "ambiguous candidates",
+  "text": "He used a wod to build the shelf.",
+  "gold": "He used a wood to build the shelf.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "wod",
+    "gold": "wood",
+    "acceptable": [
+     "wood",
+     "wooden"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A32",
+  "category": "ambiguous candidates",
+  "text": "She was tird after the long journey.",
+  "gold": "She was tired after the long journey.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "tird",
+    "gold": "tired",
+    "acceptable": [
+     "tired"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A33",
+  "category": "proper noun / domain term",
+  "text": "Priya moved to Hyderabad last year.",
+  "gold": "Priya moved to Hyderabad last year.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A34",
+  "category": "proper noun / domain term",
+  "text": "The BERT model was fine-tuned using PyTorch.",
+  "gold": "The BERT model was fine-tuned using PyTorch.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A35",
+  "category": "proper noun / domain term",
+  "text": "The patient was given paracetamol for fever.",
+  "gold": "The patient was given paracetamol for fever.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A36",
+  "category": "proper noun / domain term",
+  "text": "Anthropic released a new model in San Francisco.",
+  "gold": "Anthropic released a new model in San Francisco.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A37",
+  "category": "proper noun / domain term",
+  "text": "Ramesh recieved the NLP assignment on Monday.",
+  "gold": "Ramesh received the NLP assignment on Monday.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "recieved",
+    "gold": "received",
+    "acceptable": [
+     "received"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A38",
+  "category": "proper noun / domain term",
+  "text": "The tokenizer splits text into tokens before lemmatization.",
+  "gold": "The tokenizer splits text into tokens before lemmatization.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A39",
+  "category": "proper noun / domain term",
+  "text": "Dr. Sharma prescribed ibuprofen for the inflamation.",
+  "gold": "Dr. Sharma prescribed ibuprofen for the inflammation.",
+  "errors": [
+   {
+    "token_index": 7,
+    "original": "inflamation",
+    "gold": "inflammation",
+    "acceptable": [
+     "inflammation"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A40",
+  "category": "proper noun / domain term",
+  "text": "We deployed the Flask app on Kubernets yesterday.",
+  "gold": "We deployed the Flask app on Kubernetes yesterday.",
+  "errors": [
+   {
+    "token_index": 6,
+    "original": "Kubernets",
+    "gold": "Kubernetes",
+    "acceptable": [
+     "kubernetes"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "A41",
+  "category": "correct sentence",
+  "text": "The weather is nice and I will see you tomorrow.",
+  "gold": "The weather is nice and I will see you tomorrow.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A42",
+  "category": "correct sentence",
+  "text": "She is taller than her brother.",
+  "gold": "She is taller than her brother.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A43",
+  "category": "correct sentence",
+  "text": "Their house is near the river, and they're moving soon.",
+  "gold": "Their house is near the river, and they're moving soon.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A44",
+  "category": "correct sentence",
+  "text": "We watched the sea from the balcony.",
+  "gold": "We watched the sea from the balcony.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A45",
+  "category": "correct sentence",
+  "text": "Please accept our apologies for the delay.",
+  "gold": "Please accept our apologies for the delay.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A46",
+  "category": "correct sentence",
+  "text": "I need your advice on this matter.",
+  "gold": "I need your advice on this matter.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A47",
+  "category": "correct sentence",
+  "text": "The quick brown fox jumps over the lazy dog.",
+  "gold": "The quick brown fox jumps over the lazy dog.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "A48",
+  "category": "correct sentence",
+  "text": "It's a pleasure to meet you, and I hope your journey was comfortable.",
+  "gold": "It's a pleasure to meet you, and I hope your journey was comfortable.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ }
+]

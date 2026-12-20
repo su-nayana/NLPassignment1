@@ -1,0 +1,936 @@
+[
+ {
+  "id": "P1",
+  "target": "wether",
+  "A": {
+   "sentence": "The wether is lovely today.",
+   "expected": "weather",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "weather",
+   "top": "weather",
+   "cands": [
+    "weather:0.81/0.16/0.70",
+    "whether:0.81/0.04/0.16",
+    "wither:0.83/0.01/0.05",
+    "other:0.54/0.24/0.02"
+   ],
+   "confidence": "medium",
+   "explanation": "'wether' is not in the 25,960-word dictionary and is not a recognised abbreviation, domain term or proper noun, so it is treated as a non-word spelling error. Spelling: 'weather' is 1 edit(s) from 'wether' (insert 'a'; similarity 0.81). Context: in the reference corpus \u2018the weather\u2019 occurs 30 times and \u2018weather is\u2019 occurs 6 times (context score 0.16). Versus 'whether' (spelling 0.81, context 0.04; \u2018the whether\u2019 1\u00d7, \u2018whether is\u2019 0\u00d7): the ranking score favours 'weather' by 1.45 log-odds, of which spelling/phonetic similarity +0.00, sentence context +1.45, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'wither' would be chosen instead; the context changes the decision. Context alone would prefer 'other', so spelling similarity was needed to choose. Confidence: medium (posterior 0.70, margin 0.5336).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "weather",
+    "top_candidate": "weather",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "wether",
+      "to": "weather",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 2,
+        "to": "a"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "the",
+       "weather"
+      ],
+      "count": 30
+     },
+     {
+      "ngram": [
+       "weather",
+       "is"
+      ],
+      "count": 6
+     },
+     {
+      "ngram": [
+       "the",
+       "whether"
+      ],
+      "count": 1
+     },
+     {
+      "ngram": [
+       "whether",
+       "is"
+      ],
+      "count": 0
+     }
+    ],
+    "neighbor_words_cited": [
+     "the",
+     "is"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "wither",
+    "counterfactual_ctx_only": "other"
+   },
+   "detection_gain": null,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "I wonder wether it will rain.",
+   "expected": "whether",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "whether",
+   "top": "whether",
+   "cands": [
+    "whether:0.81/0.71/0.95",
+    "weather:0.81/0.02/0.03",
+    "wither:0.83/0.01/0.01",
+    "rather:0.54/0.09/0.00"
+   ],
+   "confidence": "high",
+   "explanation": "'wether' is not in the 25,960-word dictionary and is not a recognised abbreviation, domain term or proper noun, so it is treated as a non-word spelling error. Spelling: 'whether' is 1 edit(s) from 'wether' (insert 'h'; similarity 0.81). Context: in the reference corpus \u2018wonder whether\u2019 occurs 12 times and \u2018whether it\u2019 occurs 106 times (context score 0.71). Versus 'weather' (spelling 0.81, context 0.02; \u2018wonder weather\u2019 0\u00d7, \u2018weather it\u2019 0\u00d7): the ranking score favours 'whether' by 3.47 log-odds, of which spelling/phonetic similarity +0.00, sentence context +3.47, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'wither' would be chosen instead; the context changes the decision. Confidence: high (posterior 0.95, margin 0.9203).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "whether",
+    "top_candidate": "whether",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "wether",
+      "to": "whether",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 1,
+        "to": "h"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "wonder",
+       "whether"
+      ],
+      "count": 12
+     },
+     {
+      "ngram": [
+       "whether",
+       "it"
+      ],
+      "count": 106
+     },
+     {
+      "ngram": [
+       "wonder",
+       "weather"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "weather",
+       "it"
+      ],
+      "count": 0
+     }
+    ],
+    "neighbor_words_cited": [
+     "wonder",
+     "it"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "wither",
+    "counterfactual_ctx_only": "whether"
+   },
+   "detection_gain": null,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": {
+   "weather": [
+    0.1642,
+    0.0222
+   ],
+   "whether": [
+    0.0387,
+    0.7105
+   ]
+  },
+  "expected_changes": true,
+  "recommendation_changed": true,
+  "explanation_neighbours_A": [
+   "is",
+   "the"
+  ],
+  "explanation_neighbours_B": [
+   "it",
+   "wonder"
+  ],
+  "explanation_changed": true
+ },
+ {
+  "id": "P2",
+  "target": "ther",
+  "A": {
+   "sentence": "Ther is a cat on the mat.",
+   "expected": "there",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "There",
+   "top": "There",
+   "cands": [
+    "there:0.75/0.43/0.85",
+    "their:0.75/0.04/0.07",
+    "other:0.65/0.06/0.03",
+    "the:0.54/0.21/0.02"
+   ],
+   "confidence": "high",
+   "explanation": "'Ther' is a valid English word, but in this sentence the language model finds 'there' 15.7 log-units more likely than 'Ther' (threshold 6.0); 'there' is supported by 8922 corpus occurrences of its neighbouring n-grams, 'Ther' by 0. Spelling: 'there' is 1 edit(s) from 'Ther' (insert 'e'; similarity 0.75). Context: in the reference corpus \u2018there\u2019 occurs 2837 times and \u2018there is\u2019 occurs 2070 times (context score 0.43). Versus 'their' (spelling 0.75, context 0.04; \u2018their\u2019 334\u00d7, \u2018their is\u2019 1\u00d7): the ranking score favours 'there' by 2.45 log-odds, of which spelling/phonetic similarity +0.00, sentence context +2.45, word frequency +0.00. The deciding factor is sentence context. 'there' and 'their' are equally close in spelling (0.75 vs 0.75); only the context separates them. Confidence: high (posterior 0.85, margin 0.7726).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "There",
+    "top_candidate": "there",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "ther",
+      "to": "there",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 4,
+        "to": "e"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "<s>",
+       "there"
+      ],
+      "count": 2837
+     },
+     {
+      "ngram": [
+       "there",
+       "is"
+      ],
+      "count": 2070
+     },
+     {
+      "ngram": [
+       "<s>",
+       "their"
+      ],
+      "count": 334
+     },
+     {
+      "ngram": [
+       "their",
+       "is"
+      ],
+      "count": 1
+     }
+    ],
+    "neighbor_words_cited": [
+     "is"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "there",
+    "counterfactual_ctx_only": "there"
+   },
+   "detection_gain": 15.711,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "We visited ther house yesterday.",
+   "expected": "their",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "their",
+   "top": "their",
+   "cands": [
+    "their:0.75/0.16/0.60",
+    "there:0.75/0.05/0.20",
+    "the:0.54/0.39/0.08",
+    "other:0.65/0.05/0.04"
+   ],
+   "confidence": "medium",
+   "explanation": "'ther' is a valid English word, but in this sentence the language model finds 'the' 13.9 log-units more likely than 'ther' (threshold 6.0); 'the' is supported by 504 corpus occurrences of its neighbouring n-grams, 'ther' by 0. Spelling: 'their' is 1 edit(s) from 'ther' (insert 'i'; similarity 0.75). Context: in the reference corpus \u2018visited their\u2019 occurs 1 times and \u2018their house\u2019 occurs 14 times (context score 0.16). Versus 'there' (spelling 0.75, context 0.05; \u2018visited there\u2019 0\u00d7, \u2018there house\u2019 0\u00d7): the ranking score favours 'their' by 1.10 log-odds, of which spelling/phonetic similarity +0.00, sentence context +1.10, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'there' would be chosen instead; the context changes the decision. Context alone would prefer 'the', so spelling similarity was needed to choose. Confidence: medium (posterior 0.60, margin 0.3991).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "their",
+    "top_candidate": "their",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "ther",
+      "to": "their",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 3,
+        "to": "i"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "visited",
+       "their"
+      ],
+      "count": 1
+     },
+     {
+      "ngram": [
+       "their",
+       "house"
+      ],
+      "count": 14
+     },
+     {
+      "ngram": [
+       "visited",
+       "there"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "there",
+       "house"
+      ],
+      "count": 0
+     }
+    ],
+    "neighbor_words_cited": [
+     "visited",
+     "house"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "there",
+    "counterfactual_ctx_only": "the"
+   },
+   "detection_gain": 13.872,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": {
+   "their": [
+    0.0376,
+    0.1629
+   ],
+   "there": [
+    0.4337,
+    0.0543
+   ]
+  },
+  "expected_changes": true,
+  "recommendation_changed": true,
+  "explanation_neighbours_A": [
+   "is"
+  ],
+  "explanation_neighbours_B": [
+   "house",
+   "visited"
+  ],
+  "explanation_changed": true
+ },
+ {
+  "id": "P3",
+  "target": "sea",
+  "A": {
+   "sentence": "I will sea you tomorrow.",
+   "expected": "see",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "see",
+   "top": "see",
+   "cands": [
+    "see:0.68/0.78/0.98",
+    "set:0.46/0.07/0.00",
+    "seat:0.54/0.02/0.00",
+    "sex:0.51/0.03/0.00"
+   ],
+   "confidence": "high",
+   "explanation": "'sea' is a valid English word, but in this sentence the language model finds 'see' 11.8 log-units more likely than 'sea' (threshold 6.0); 'see' is supported by 123 corpus occurrences of its neighbouring n-grams, 'sea' by 1. Spelling: 'see' is 1 edit(s) from 'sea' (substitute 'a' with 'e'; similarity 0.68). Context: in the reference corpus \u2018will see\u2019 occurs 60 times and \u2018see you\u2019 occurs 59 times (context score 0.78). Versus 'set' (spelling 0.46, context 0.07; \u2018will set\u2019 21\u00d7, \u2018set you\u2019 1\u00d7): the ranking score favours 'see' by 5.39 log-odds, of which spelling/phonetic similarity +3.01, sentence context +2.38, word frequency +0.00. The deciding factor is spelling/phonetic similarity. Confidence: high (posterior 0.98, margin 0.9762).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "see",
+    "top_candidate": "see",
+    "status": "auto_correct",
+    "primary_factor": "lex",
+    "edit_claims": [
+     {
+      "from": "sea",
+      "to": "see",
+      "ops": [
+       {
+        "from": "a",
+        "op": "substitute",
+        "pos": 2,
+        "to": "e"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "homophone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "will",
+       "see"
+      ],
+      "count": 60
+     },
+     {
+      "ngram": [
+       "see",
+       "you"
+      ],
+      "count": 59
+     },
+     {
+      "ngram": [
+       "will",
+       "set"
+      ],
+      "count": 21
+     },
+     {
+      "ngram": [
+       "set",
+       "you"
+      ],
+      "count": 1
+     }
+    ],
+    "neighbor_words_cited": [
+     "will",
+     "you"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "see",
+    "counterfactual_ctx_only": "see"
+   },
+   "detection_gain": 11.837,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "We swam in the sea yesterday.",
+   "expected": "sea",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "sea",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": null,
+  "expected_changes": true,
+  "recommendation_changed": true,
+  "explanation_neighbours_A": [
+   "will",
+   "you"
+  ],
+  "explanation_neighbours_B": [],
+  "explanation_changed": true
+ },
+ {
+  "id": "P4",
+  "target": "then",
+  "A": {
+   "sentence": "He is taller then me.",
+   "expected": "than",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "than",
+   "top": "than",
+   "cands": [
+    "than:0.75/0.61/0.94",
+    "thin:0.75/0.02/0.03",
+    "them:0.63/0.04/0.01",
+    "the:0.54/0.12/0.01"
+   ],
+   "confidence": "high",
+   "explanation": "'then' is a valid English word, but in this sentence the language model finds 'than' 9.1 log-units more likely than 'then' (threshold 6.0); 'than' is supported by 30 corpus occurrences of its neighbouring n-grams, 'then' by 0. Spelling: 'than' is 1 edit(s) from 'then' (substitute 'e' with 'a'; similarity 0.75). Context: in the reference corpus \u2018taller than\u2019 occurs 6 times and \u2018than me\u2019 occurs 14 times (context score 0.61). Versus 'thin' (spelling 0.75, context 0.02; \u2018taller thin\u2019 0\u00d7, \u2018thin me\u2019 0\u00d7): the ranking score favours 'than' by 3.55 log-odds, of which spelling/phonetic similarity +0.00, sentence context +3.55, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'thin' would be chosen instead; the context changes the decision. Confidence: high (posterior 0.94, margin 0.9092).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "than",
+    "top_candidate": "than",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "then",
+      "to": "than",
+      "ops": [
+       {
+        "from": "e",
+        "op": "substitute",
+        "pos": 2,
+        "to": "a"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "taller",
+       "than"
+      ],
+      "count": 6
+     },
+     {
+      "ngram": [
+       "than",
+       "me"
+      ],
+      "count": 14
+     },
+     {
+      "ngram": [
+       "taller",
+       "thin"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "thin",
+       "me"
+      ],
+      "count": 0
+     }
+    ],
+    "neighbor_words_cited": [
+     "taller",
+     "me"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "thin",
+    "counterfactual_ctx_only": "than"
+   },
+   "detection_gain": 9.14,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "First we ate, then we left.",
+   "expected": "then",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "then",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": null,
+  "expected_changes": true,
+  "recommendation_changed": true,
+  "explanation_neighbours_A": [
+   "me",
+   "taller"
+  ],
+  "explanation_neighbours_B": [],
+  "explanation_changed": true
+ },
+ {
+  "id": "P5",
+  "target": "Their",
+  "A": {
+   "sentence": "Their going to the party tonight.",
+   "expected": "They're",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "Their",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": false,
+   "top_ok": false
+  },
+  "B": {
+   "sentence": "Their house is very big.",
+   "expected": "Their",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "Their",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": null,
+  "expected_changes": true,
+  "recommendation_changed": false,
+  "explanation_neighbours_A": [],
+  "explanation_neighbours_B": [],
+  "explanation_changed": false
+ },
+ {
+  "id": "P6",
+  "target": "affect",
+  "A": {
+   "sentence": "The drug had a strong affect on him.",
+   "expected": "effect",
+   "flagged": true,
+   "status": "auto_correct",
+   "applied": "effect",
+   "top": "effect",
+   "cands": [
+    "effect:0.83/0.78/0.95",
+    "affects:0.75/0.11/0.05"
+   ],
+   "confidence": "high",
+   "explanation": "'affect' is a valid English word, but in this sentence the language model finds 'effect' 6.6 log-units more likely than 'affect' (threshold 6.0); 'effect' is supported by 113 corpus occurrences of its neighbouring n-grams, 'affect' by 0. Spelling: 'effect' is 1 edit(s) from 'affect' (substitute 'a' with 'e'; similarity 0.83). Context: in the reference corpus \u2018strong effect\u2019 occurs 1 times and \u2018effect on\u2019 occurs 112 times (context score 0.78). Versus 'affects' (spelling 0.75, context 0.11; \u2018strong affects\u2019 0\u00d7, \u2018affects on\u2019 1\u00d7): the ranking score favours 'effect' by 2.94 log-odds, of which spelling/phonetic similarity +1.00, sentence context +1.94, word frequency +0.00. The deciding factor is sentence context. Confidence: high (posterior 0.95, margin 0.8992).",
+   "claims": {
+    "strategy": 2,
+    "recommended": "effect",
+    "top_candidate": "effect",
+    "status": "auto_correct",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "affect",
+      "to": "effect",
+      "ops": [
+       {
+        "from": "a",
+        "op": "substitute",
+        "pos": 0,
+        "to": "e"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "homophone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "strong",
+       "effect"
+      ],
+      "count": 1
+     },
+     {
+      "ngram": [
+       "effect",
+       "on"
+      ],
+      "count": 112
+     },
+     {
+      "ngram": [
+       "strong",
+       "affects"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "affects",
+       "on"
+      ],
+      "count": 1
+     }
+    ],
+    "neighbor_words_cited": [
+     "strong",
+     "on"
+    ],
+    "states_uncertainty": false,
+    "discriminates": true,
+    "counterfactual_lex_only": "effect",
+    "counterfactual_ctx_only": "effect"
+   },
+   "detection_gain": 6.551,
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "The weather will affect the match.",
+   "expected": "affect",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "affect",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": null,
+  "expected_changes": true,
+  "recommendation_changed": true,
+  "explanation_neighbours_A": [
+   "on",
+   "strong"
+  ],
+  "explanation_neighbours_B": [],
+  "explanation_changed": true
+ },
+ {
+  "id": "P7",
+  "target": "from",
+  "A": {
+   "sentence": "Please fill in the from before Friday.",
+   "expected": "form",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "from",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": false,
+   "top_ok": false
+  },
+  "B": {
+   "sentence": "I come from a small village.",
+   "expected": "from",
+   "flagged": false,
+   "status": "not flagged",
+   "applied": "from",
+   "top": null,
+   "cands": [],
+   "explanation": "(no issue reported: word kept)",
+   "applied_ok": true,
+   "top_ok": true
+  },
+  "ctx_score_shift": null,
+  "expected_changes": true,
+  "recommendation_changed": false,
+  "explanation_neighbours_A": [],
+  "explanation_neighbours_B": [],
+  "explanation_changed": false
+ },
+ {
+  "id": "P8",
+  "target": "bord",
+  "A": {
+   "sentence": "The bord was full of notes.",
+   "expected": "board",
+   "flagged": true,
+   "status": "uncertain",
+   "applied": "bord",
+   "top": "board",
+   "cands": [
+    "board:0.75/0.26/0.48",
+    "bird:0.78/0.07/0.19",
+    "bard:0.75/0.04/0.08",
+    "bored:0.75/0.04/0.06"
+   ],
+   "confidence": "low",
+   "explanation": "'bord' is not in the 25,960-word dictionary and is not a recognised abbreviation, domain term or proper noun, so it is treated as a non-word spelling error. Spelling: 'board' is 1 edit(s) from 'bord' (insert 'a'; similarity 0.75). Context: in the reference corpus \u2018the board\u2019 occurs 290 times and \u2018board was\u2019 occurs 13 times (context score 0.26). Versus 'bird' (spelling 0.78, context 0.07; \u2018the bird\u2019 14\u00d7, \u2018bird was\u2019 1\u00d7): the ranking score favours 'board' by 0.94 log-odds, of which spelling/phonetic similarity -0.40, sentence context +1.34, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'bird' would be chosen instead; the context changes the decision. The original word was KEPT and 'board' is only a suggestion because the best candidate's posterior is below the threshold (0.5). Confidence: low. Please check the intended meaning.",
+   "claims": {
+    "strategy": 2,
+    "recommended": "bord",
+    "top_candidate": "board",
+    "status": "uncertain",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "bord",
+      "to": "board",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 2,
+        "to": "a"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "the",
+       "board"
+      ],
+      "count": 290
+     },
+     {
+      "ngram": [
+       "board",
+       "was"
+      ],
+      "count": 13
+     },
+     {
+      "ngram": [
+       "the",
+       "bird"
+      ],
+      "count": 14
+     },
+     {
+      "ngram": [
+       "bird",
+       "was"
+      ],
+      "count": 1
+     }
+    ],
+    "neighbor_words_cited": [
+     "the",
+     "was"
+    ],
+    "states_uncertainty": true,
+    "discriminates": true,
+    "counterfactual_lex_only": "bird",
+    "counterfactual_ctx_only": "board"
+   },
+   "detection_gain": null,
+   "applied_ok": false,
+   "top_ok": true
+  },
+  "B": {
+   "sentence": "He felt bord all day.",
+   "expected": "bored",
+   "flagged": true,
+   "status": "uncertain",
+   "applied": "bord",
+   "top": "board",
+   "cands": [
+    "board:0.75/0.18/0.32",
+    "bird:0.78/0.08/0.22",
+    "bored:0.75/0.08/0.15",
+    "bard:0.75/0.05/0.08"
+   ],
+   "confidence": "low",
+   "explanation": "'bord' is not in the 25,960-word dictionary and is not a recognised abbreviation, domain term or proper noun, so it is treated as a non-word spelling error. Spelling: 'board' is 1 edit(s) from 'bord' (insert 'a'; similarity 0.75). Context: in the reference corpus \u2018felt board\u2019 occurs 0 times and \u2018board all\u2019 occurs 0 times (context score 0.18). Versus 'bird' (spelling 0.78, context 0.08; \u2018felt bird\u2019 0\u00d7, \u2018bird all\u2019 0\u00d7): the ranking score favours 'board' by 0.40 log-odds, of which spelling/phonetic similarity -0.40, sentence context +0.80, word frequency +0.00. The deciding factor is sentence context. Counterfactual: if only spelling and frequency were used, 'bird' would be chosen instead; the context changes the decision. The original word was KEPT and 'board' is only a suggestion because the best candidate's posterior is below the threshold (0.5); the best two candidates are too close (margin 0.1078 < 0.2). Confidence: low. Please check the intended meaning.",
+   "claims": {
+    "strategy": 2,
+    "recommended": "bord",
+    "top_candidate": "board",
+    "status": "uncertain",
+    "primary_factor": "ctx",
+    "edit_claims": [
+     {
+      "from": "bord",
+      "to": "board",
+      "ops": [
+       {
+        "from": "",
+        "op": "insert",
+        "pos": 2,
+        "to": "a"
+       }
+      ],
+      "phon_sim": 1.0,
+      "phon_kind": "same_metaphone"
+     }
+    ],
+    "count_claims": [
+     {
+      "ngram": [
+       "felt",
+       "board"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "board",
+       "all"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "felt",
+       "bird"
+      ],
+      "count": 0
+     },
+     {
+      "ngram": [
+       "bird",
+       "all"
+      ],
+      "count": 0
+     }
+    ],
+    "neighbor_words_cited": [
+     "felt",
+     "all"
+    ],
+    "states_uncertainty": true,
+    "discriminates": true,
+    "counterfactual_lex_only": "bird",
+    "counterfactual_ctx_only": "board"
+   },
+   "detection_gain": null,
+   "applied_ok": false,
+   "top_ok": false
+  },
+  "ctx_score_shift": {
+   "board": [
+    0.2637,
+    0.1757
+   ],
+   "bored": [
+    0.0352,
+    0.0786
+   ]
+  },
+  "expected_changes": true,
+  "recommendation_changed": false,
+  "explanation_neighbours_A": [
+   "the",
+   "was"
+  ],
+  "explanation_neighbours_B": [
+   "all",
+   "felt"
+  ],
+  "explanation_changed": true
+ }
+]

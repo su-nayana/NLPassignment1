@@ -1,0 +1,19 @@
+{
+ "lex_scale": 14.0,
+ "ctx_scale": 0.3,
+ "prior_scale": 0.0,
+ "alpha_edit": 0.7,
+ "edit_power": 2.0,
+ "theta_min": 0.5,
+ "delta": 0.2,
+ "max_edit_cost": 2.4,
+ "k_candidates": 10,
+ "proper_noun_extra": 0.15,
+ "rw_tau": 6.0,
+ "rw_tau_auto": 6.0,
+ "rw_min_support": 2,
+ "rw_auto_support": 20,
+ "rw_alt_min_zipf": 3.3,
+ "rw_edit1_min_zipf": 4.0,
+ "enable_real_word": true
+}

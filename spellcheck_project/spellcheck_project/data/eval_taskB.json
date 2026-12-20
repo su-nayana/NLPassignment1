@@ -1,0 +1,422 @@
+[
+ {
+  "id": "B01",
+  "category": "single obvious correction",
+  "text": "The accomodation was clean and comfortable.",
+  "gold": "The accommodation was clean and comfortable.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "accomodation",
+    "gold": "accommodation",
+    "acceptable": [
+     "accommodation"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B02",
+  "category": "single obvious correction",
+  "text": "I beleive the answer is correct.",
+  "gold": "I believe the answer is correct.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "beleive",
+    "gold": "believe",
+    "acceptable": [
+     "believe"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B03",
+  "category": "single obvious correction",
+  "text": "She graduated from the univeristy in 2020.",
+  "gold": "She graduated from the university in 2020.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "univeristy",
+    "gold": "university",
+    "acceptable": [
+     "university"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B04",
+  "category": "single obvious correction",
+  "text": "This is a very importnat decision.",
+  "gold": "This is a very important decision.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "importnat",
+    "gold": "important",
+    "acceptable": [
+     "important"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B05",
+  "category": "multiple plausible candidates",
+  "text": "I need to wiet for the bus.",
+  "gold": "I need to wait for the bus.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "wiet",
+    "gold": "wait",
+    "acceptable": [
+     "wait"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B06",
+  "category": "multiple plausible candidates",
+  "text": "She was wering a red dress.",
+  "gold": "She was wearing a red dress.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "wering",
+    "gold": "wearing",
+    "acceptable": [
+     "wearing"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B07",
+  "category": "multiple plausible candidates",
+  "text": "The bord was covered with notes.",
+  "gold": "The board was covered with notes.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "bord",
+    "gold": "board",
+    "acceptable": [
+     "board"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B08",
+  "category": "multiple plausible candidates",
+  "text": "He took a deap breath.",
+  "gold": "He took a deep breath.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "deap",
+    "gold": "deep",
+    "acceptable": [
+     "deep"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B09",
+  "category": "real word in wrong context",
+  "text": "The principle of the school gave a speech.",
+  "gold": "The principal of the school gave a speech.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "principle",
+    "gold": "principal",
+    "acceptable": [
+     "principal"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B10",
+  "category": "real word in wrong context",
+  "text": "I hope your feeling better soon.",
+  "gold": "I hope you're feeling better soon.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "your",
+    "gold": "you're",
+    "acceptable": [
+     "you're"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B11",
+  "category": "real word in wrong context",
+  "text": "She has been working hear for five years.",
+  "gold": "She has been working here for five years.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "hear",
+    "gold": "here",
+    "acceptable": [
+     "here"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B12",
+  "category": "real word in wrong context",
+  "text": "The medicine had a strong affect on him.",
+  "gold": "The medicine had a strong effect on him.",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "affect",
+    "gold": "effect",
+    "acceptable": [
+     "effect"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B13",
+  "category": "phonetically similar words",
+  "text": "We went threw the tunnel.",
+  "gold": "We went through the tunnel.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "threw",
+    "gold": "through",
+    "acceptable": [
+     "through"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B14",
+  "category": "phonetically similar words",
+  "text": "Please weight for me outside.",
+  "gold": "Please wait for me outside.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "weight",
+    "gold": "wait",
+    "acceptable": [
+     "wait"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B15",
+  "category": "phonetically similar words",
+  "text": "I herd the news on the radio.",
+  "gold": "I heard the news on the radio.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "herd",
+    "gold": "heard",
+    "acceptable": [
+     "heard"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B16",
+  "category": "phonetically similar words",
+  "text": "The wind blue the leaves away.",
+  "gold": "The wind blew the leaves away.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "blue",
+    "gold": "blew",
+    "acceptable": [
+     "blew"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "B17",
+  "category": "domain term / proper noun (keep)",
+  "text": "Sundar Pichai spoke about TensorFlow at Google.",
+  "gold": "Sundar Pichai spoke about TensorFlow at Google.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B18",
+  "category": "domain term / proper noun (keep)",
+  "text": "The ECG showed tachycardia in the patient.",
+  "gold": "The ECG showed tachycardia in the patient.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B19",
+  "category": "domain term / proper noun (keep)",
+  "text": "We used scikit-learn and NumPy for the experiment.",
+  "gold": "We used scikit-learn and NumPy for the experiment.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B20",
+  "category": "domain term / proper noun (keep)",
+  "text": "Kubernetes pods were scheduled on the GPU node.",
+  "gold": "Kubernetes pods were scheduled on the GPU node.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B21",
+  "category": "undeterminable intent (abstain)",
+  "text": "Look at the bil.",
+  "gold": "Look at the bill.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "bil",
+    "gold": "bill",
+    "acceptable": [
+     "bell",
+     "bid",
+     "bill",
+     "bin",
+     "bit"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "B22",
+  "category": "undeterminable intent (abstain)",
+  "text": "He put it in the ben.",
+  "gold": "He put it in the bin.",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "ben",
+    "gold": "bin",
+    "acceptable": [
+     "bed",
+     "bin",
+     "bun",
+     "den",
+     "pen"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "B23",
+  "category": "undeterminable intent (abstain)",
+  "text": "Can you hand me the pne?",
+  "gold": "Can you hand me the pen?",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "pne",
+    "gold": "pen",
+    "acceptable": [
+     "one",
+     "pan",
+     "pen",
+     "pin",
+     "pine"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "B24",
+  "category": "undeterminable intent (abstain)",
+  "text": "She showed me her ses.",
+  "gold": "She showed me her seas.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "ses",
+    "gold": "seas",
+    "acceptable": [
+     "sea",
+     "seas",
+     "see",
+     "set",
+     "yes"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "B25",
+  "category": "correct sentence (keep)",
+  "text": "The meeting starts at nine in the morning.",
+  "gold": "The meeting starts at nine in the morning.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B26",
+  "category": "correct sentence (keep)",
+  "text": "Whether the weather improves is not certain.",
+  "gold": "Whether the weather improves is not certain.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B27",
+  "category": "correct sentence (keep)",
+  "text": "They're planning to visit their grandparents there.",
+  "gold": "They're planning to visit their grandparents there.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "B28",
+  "category": "correct sentence (keep)",
+  "text": "I would accept your advice and move forward.",
+  "gold": "I would accept your advice and move forward.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ }
+]

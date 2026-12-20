@@ -1,0 +1,33 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.0.2.2:5000
+Press CTRL+C to quit
+
+======================================================================
+[CHECK] original : I recieved the wether report yesterday. I do not know wether he will come. Their going to the market, and I will sea you tomorow.
+[CHECK] suggested: I received the weather report yesterday. I do not know whether he will come. Their going to the market, and I will see you tomorrow.   (5 issue(s), 0.11s)
+   - 'recieved'     non-word  auto_correct -> 'received'   top='received' final=0.8569
+   - 'wether'       non-word  auto_correct -> 'weather'   top='weather' final=0.6038
+   - 'wether'       non-word  auto_correct -> 'whether'   top='whether' final=0.9305
+   - 'sea'          real-word auto_correct -> 'see'   top='see' final=0.9807
+   - 'tomorow'      non-word  auto_correct -> 'tomorrow'   top='tomorrow' final=1.0
+127.0.0.1 - - [20/Dec/2026 04:59:32] "POST /api/check HTTP/1.1" 200 -
+
+======================================================================
+[CHECK] original : Priya works at Infosys in Hyderabad and uses TensorFlow. The patient recieved paracetamol for the inflamation.
+[CHECK] suggested: Priya works at Infosys in Hyderabad and uses TensorFlow. The patient received paracetamol for the information.   (3 issue(s), 0.17s)
+   - 'Priya'        non-word  uncertain    -> 'Priya'   top='prima' final=0.1746
+   - 'recieved'     non-word  auto_correct -> 'received'   top='received' final=0.8315
+   - 'inflamation'  non-word  auto_correct -> 'information'   top='information' final=0.6129
+127.0.0.1 - - [20/Dec/2026 04:59:33] "POST /api/check HTTP/1.1" 200 -
+
+######################################################################
+[FINAL] original : I do not know wether he will come.
+[FINAL] corrected: I do not know whether he will come.
+######################################################################
+127.0.0.1 - - [20/Dec/2026 04:59:33] "POST /api/finalize HTTP/1.1" 200 -
+[FEEDBACK] {'action': 'explanation_rating', 'original': 'wether', 'helpful': True, 'strategy': 2, 'time': '2026-12-20 04:59:33'}
+127.0.0.1 - - [20/Dec/2026 04:59:33] "POST /api/feedback HTTP/1.1" 200 -

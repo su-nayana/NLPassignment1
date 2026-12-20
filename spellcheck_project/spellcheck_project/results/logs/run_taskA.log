@@ -1,0 +1,27 @@
+
+== Overall (Task A, 48 sentences) ==
+Baseline: dictionary + edit distance     P=0.755 R=0.771 F1=0.763 CorrAcc=0.646 FCR=0.0192
+External: pyspellchecker library         P=0.822 R=0.771 F1=0.796 CorrAcc=0.604 FCR=0.0192
+Proposed: context-aware hybrid           P=0.956 R=0.896 F1=0.925 CorrAcc=0.771 FCR=0.0000
+
+== Ablation ==
+Full system                                                    F1=0.925 CorrAcc=0.771 FCR=0.0000
+- contextual evidence (ctx_scale=0, no real-word detection)    F1=0.837 CorrAcc=0.500 FCR=0.0000
+- real-word detection                                          F1=0.837 CorrAcc=0.625 FCR=0.0000
+- abstention (always correct: theta=0, delta=0)                F1=0.925 CorrAcc=0.833 FCR=0.0000
+- phonetic similarity (alpha_edit=1)                           F1=0.925 CorrAcc=0.771 FCR=0.0000
+- domain lexicon                                               F1=0.878 CorrAcc=0.771 FCR=0.0000
+
+== By category (proposed vs baseline edit-distance) ==
+Baseline: dictionary + non-word error               F1=1.00 acc=1.0 FCR=0.0
+Baseline: dictionary + real-word error              F1=0.00 acc=0.0 FCR=0.0
+Baseline: dictionary + multiple errors              F1=0.98 acc=0.952 FCR=0.0
+Baseline: dictionary + ambiguous candidates         F1=0.86 acc=0.125 FCR=0.0
+Baseline: dictionary + proper noun / domain term    F1=0.33 acc=0.667 FCR=0.1071
+Baseline: dictionary + correct sentence             F1=0.00 acc=None FCR=0.0
+Proposed: context-awar non-word error               F1=1.00 acc=1.0 FCR=0.0
+Proposed: context-awar real-word error              F1=0.67 acc=0.5 FCR=0.0
+Proposed: context-awar multiple errors              F1=1.00 acc=0.857 FCR=0.0
+Proposed: context-awar ambiguous candidates         F1=1.00 acc=0.75 FCR=0.0
+Proposed: context-awar proper noun / domain term    F1=0.57 acc=0.333 FCR=0.0
+Proposed: context-awar correct sentence             F1=0.00 acc=None FCR=0.0

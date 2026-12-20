@@ -1,0 +1,66 @@
+[
+ {
+  "id": "P1",
+  "target": "wether",
+  "sentence_a": "The wether is lovely today.",
+  "expected_a": "weather",
+  "sentence_b": "I wonder wether it will rain.",
+  "expected_b": "whether"
+ },
+ {
+  "id": "P2",
+  "target": "ther",
+  "sentence_a": "Ther is a cat on the mat.",
+  "expected_a": "there",
+  "sentence_b": "We visited ther house yesterday.",
+  "expected_b": "their"
+ },
+ {
+  "id": "P3",
+  "target": "sea",
+  "sentence_a": "I will sea you tomorrow.",
+  "expected_a": "see",
+  "sentence_b": "We swam in the sea yesterday.",
+  "expected_b": "sea"
+ },
+ {
+  "id": "P4",
+  "target": "then",
+  "sentence_a": "He is taller then me.",
+  "expected_a": "than",
+  "sentence_b": "First we ate, then we left.",
+  "expected_b": "then"
+ },
+ {
+  "id": "P5",
+  "target": "Their",
+  "sentence_a": "Their going to the party tonight.",
+  "expected_a": "They're",
+  "sentence_b": "Their house is very big.",
+  "expected_b": "Their"
+ },
+ {
+  "id": "P6",
+  "target": "affect",
+  "sentence_a": "The drug had a strong affect on him.",
+  "expected_a": "effect",
+  "sentence_b": "The weather will affect the match.",
+  "expected_b": "affect"
+ },
+ {
+  "id": "P7",
+  "target": "from",
+  "sentence_a": "Please fill in the from before Friday.",
+  "expected_a": "form",
+  "sentence_b": "I come from a small village.",
+  "expected_b": "from"
+ },
+ {
+  "id": "P8",
+  "target": "bord",
+  "sentence_a": "The bord was full of notes.",
+  "expected_a": "board",
+  "sentence_b": "He felt bord all day.",
+  "expected_b": "bored"
+ }
+]

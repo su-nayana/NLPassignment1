@@ -1,0 +1,597 @@
+[
+ {
+  "id": "D01",
+  "category": "non-word error",
+  "text": "The comittee will meet on Friday.",
+  "gold": "The committee will meet on Friday.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "comittee",
+    "gold": "committee",
+    "acceptable": [
+     "committee"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D02",
+  "category": "non-word error",
+  "text": "She is very frendly with everyone.",
+  "gold": "She is very friendly with everyone.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "frendly",
+    "gold": "friendly",
+    "acceptable": [
+     "friendly"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D03",
+  "category": "non-word error",
+  "text": "We had a grat time at the party.",
+  "gold": "We had a great time at the party.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "grat",
+    "gold": "great",
+    "acceptable": [
+     "great"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D04",
+  "category": "non-word error",
+  "text": "The restarant was crowded last night.",
+  "gold": "The restaurant was crowded last night.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "restarant",
+    "gold": "restaurant",
+    "acceptable": [
+     "restaurant"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D05",
+  "category": "non-word error",
+  "text": "He answered the quetion correctly.",
+  "gold": "He answered the question correctly.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "quetion",
+    "gold": "question",
+    "acceptable": [
+     "question"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D06",
+  "category": "non-word error",
+  "text": "It was an interesing lecture.",
+  "gold": "It was an interesting lecture.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "interesing",
+    "gold": "interesting",
+    "acceptable": [
+     "interesting"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D07",
+  "category": "non-word error",
+  "text": "I forgot my pasword again.",
+  "gold": "I forgot my password again.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "pasword",
+    "gold": "password",
+    "acceptable": [
+     "password"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D08",
+  "category": "non-word error",
+  "text": "The temprature dropped sharply overnight.",
+  "gold": "The temperature dropped sharply overnight.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "temprature",
+    "gold": "temperature",
+    "acceptable": [
+     "temperature"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D09",
+  "category": "non-word error",
+  "text": "My brother wants to be an enginer.",
+  "gold": "My brother wants to be an engineer.",
+  "errors": [
+   {
+    "token_index": 6,
+    "original": "enginer",
+    "gold": "engineer",
+    "acceptable": [
+     "engineer"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D10",
+  "category": "non-word error",
+  "text": "I dont like to wake up early.",
+  "gold": "I don't like to wake up early.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "dont",
+    "gold": "don't",
+    "acceptable": [
+     "don't"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D11",
+  "category": "real-word error",
+  "text": "I herd a loud noise outside.",
+  "gold": "I heard a loud noise outside.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "herd",
+    "gold": "heard",
+    "acceptable": [
+     "heard"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D12",
+  "category": "real-word error",
+  "text": "She went to the store too buy milk.",
+  "gold": "She went to the store to buy milk.",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "too",
+    "gold": "to",
+    "acceptable": [
+     "to"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D13",
+  "category": "real-word error",
+  "text": "The dog wagged it's tail happily.",
+  "gold": "The dog wagged its tail happily.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "it's",
+    "gold": "its",
+    "acceptable": [
+     "its"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D14",
+  "category": "real-word error",
+  "text": "He is better then me at chess.",
+  "gold": "He is better than me at chess.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "then",
+    "gold": "than",
+    "acceptable": [
+     "than"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D15",
+  "category": "real-word error",
+  "text": "Can I have a peace of cake?",
+  "gold": "Can I have a piece of cake?",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "peace",
+    "gold": "piece",
+    "acceptable": [
+     "piece"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D16",
+  "category": "real-word error",
+  "text": "We are going to the beech tomorrow.",
+  "gold": "We are going to the beach tomorrow.",
+  "errors": [
+   {
+    "token_index": 5,
+    "original": "beech",
+    "gold": "beach",
+    "acceptable": [
+     "beach"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D17",
+  "category": "real-word error",
+  "text": "I want to know weather it will rain.",
+  "gold": "I want to know whether it will rain.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "weather",
+    "gold": "whether",
+    "acceptable": [
+     "whether"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D18",
+  "category": "real-word error",
+  "text": "Please write down you're name here.",
+  "gold": "Please write down your name here.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "you're",
+    "gold": "your",
+    "acceptable": [
+     "your"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D19",
+  "category": "multiple errors",
+  "text": "The teacher gave us excelent feedbak on the essy.",
+  "gold": "The teacher gave us excellent feedback on the essay.",
+  "errors": [
+   {
+    "token_index": 4,
+    "original": "excelent",
+    "gold": "excellent",
+    "acceptable": [
+     "excellent"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "feedbak",
+    "gold": "feedback",
+    "acceptable": [
+     "feedback"
+    ]
+   },
+   {
+    "token_index": 8,
+    "original": "essy",
+    "gold": "essay",
+    "acceptable": [
+     "essay"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D20",
+  "category": "multiple errors",
+  "text": "I realy beleive that she is corect.",
+  "gold": "I really believe that she is correct.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "realy",
+    "gold": "really",
+    "acceptable": [
+     "really"
+    ]
+   },
+   {
+    "token_index": 2,
+    "original": "beleive",
+    "gold": "believe",
+    "acceptable": [
+     "believe"
+    ]
+   },
+   {
+    "token_index": 6,
+    "original": "corect",
+    "gold": "correct",
+    "acceptable": [
+     "correct"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D21",
+  "category": "multiple errors",
+  "text": "We shoud leave erly to avoid trafic.",
+  "gold": "We should leave early to avoid traffic.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "shoud",
+    "gold": "should",
+    "acceptable": [
+     "should"
+    ]
+   },
+   {
+    "token_index": 3,
+    "original": "erly",
+    "gold": "early",
+    "acceptable": [
+     "early"
+    ]
+   },
+   {
+    "token_index": 6,
+    "original": "trafic",
+    "gold": "traffic",
+    "acceptable": [
+     "traffic"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D22",
+  "category": "multiple errors",
+  "text": "Thier new hause is very larg.",
+  "gold": "Their new house is very large.",
+  "errors": [
+   {
+    "token_index": 0,
+    "original": "Thier",
+    "gold": "Their",
+    "acceptable": [
+     "their"
+    ]
+   },
+   {
+    "token_index": 2,
+    "original": "hause",
+    "gold": "house",
+    "acceptable": [
+     "house"
+    ]
+   },
+   {
+    "token_index": 5,
+    "original": "larg",
+    "gold": "large",
+    "acceptable": [
+     "large"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ },
+ {
+  "id": "D23",
+  "category": "correct sentence",
+  "text": "The sea was calm and the sky was clear.",
+  "gold": "The sea was calm and the sky was clear.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D24",
+  "category": "correct sentence",
+  "text": "I will see you after lunch.",
+  "gold": "I will see you after lunch.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D25",
+  "category": "correct sentence",
+  "text": "Please send the report by Friday.",
+  "gold": "Please send the report by Friday.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D26",
+  "category": "correct sentence",
+  "text": "They're going to their friend's house.",
+  "gold": "They're going to their friend's house.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D27",
+  "category": "correct sentence",
+  "text": "She is taller than me.",
+  "gold": "She is taller than me.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D28",
+  "category": "undeterminable intent (abstain)",
+  "text": "Hand me the cp.",
+  "gold": "Hand me the cup.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "cp",
+    "gold": "cup",
+    "acceptable": [
+     "cap",
+     "cop",
+     "cope",
+     "copy",
+     "cup"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "D29",
+  "category": "undeterminable intent (abstain)",
+  "text": "I saw the lak.",
+  "gold": "I saw the lake.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "lak",
+    "gold": "lake",
+    "acceptable": [
+     "lack",
+     "lad",
+     "lake",
+     "lark",
+     "leak"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "D30",
+  "category": "undeterminable intent (abstain)",
+  "text": "She held the bal.",
+  "gold": "She held the ball.",
+  "errors": [
+   {
+    "token_index": 3,
+    "original": "bal",
+    "gold": "ball",
+    "acceptable": [
+     "bad",
+     "bag",
+     "bale",
+     "ball",
+     "bat"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "D31",
+  "category": "undeterminable intent (abstain)",
+  "text": "Check the fil.",
+  "gold": "Check the file.",
+  "errors": [
+   {
+    "token_index": 2,
+    "original": "fil",
+    "gold": "file",
+    "acceptable": [
+     "file",
+     "fill",
+     "film",
+     "fin",
+     "fit"
+    ]
+   }
+  ],
+  "expected_behavior": "abstain"
+ },
+ {
+  "id": "D32",
+  "category": "proper noun / domain term",
+  "text": "Rahul works at Infosys in Bangalore.",
+  "gold": "Rahul works at Infosys in Bangalore.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D33",
+  "category": "proper noun / domain term",
+  "text": "The GPU was used for training the LSTM.",
+  "gold": "The GPU was used for training the LSTM.",
+  "errors": [],
+  "expected_behavior": "unchanged"
+ },
+ {
+  "id": "D34",
+  "category": "proper noun / domain term",
+  "text": "Maria recieved a prize in Mumbai.",
+  "gold": "Maria received a prize in Mumbai.",
+  "errors": [
+   {
+    "token_index": 1,
+    "original": "recieved",
+    "gold": "received",
+    "acceptable": [
+     "received"
+    ]
+   }
+  ],
+  "expected_behavior": "correct"
+ }
+]

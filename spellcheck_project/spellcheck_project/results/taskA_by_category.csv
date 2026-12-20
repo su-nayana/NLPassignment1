@@ -1,0 +1,19 @@
+system,category,sentences,error_tokens,precision,recall,f1,correction_accuracy,false_correction_rate
+Baseline: dictionary + edit distance,non-word error,8,8,1.0,1.0,1.0,1.0,0.0
+Baseline: dictionary + edit distance,real-word error,8,8,0.0,0.0,0.0,0.0,0.0
+Baseline: dictionary + edit distance,multiple errors,8,21,1.0,0.952,0.976,0.952,0.0
+Baseline: dictionary + edit distance,ambiguous candidates,8,8,1.0,0.75,0.857,0.125,0.0
+Baseline: dictionary + edit distance,proper noun / domain term,8,3,0.2,1.0,0.333,0.667,0.1071
+Baseline: dictionary + edit distance,correct sentence,8,0,0.0,0.0,0.0,,0.0
+External: pyspellchecker library,non-word error,8,8,1.0,1.0,1.0,0.875,0.0
+External: pyspellchecker library,real-word error,8,8,0.0,0.0,0.0,0.0,0.0
+External: pyspellchecker library,multiple errors,8,21,1.0,0.952,0.976,0.952,0.0
+External: pyspellchecker library,ambiguous candidates,8,8,1.0,0.75,0.857,0.0,0.0
+External: pyspellchecker library,proper noun / domain term,8,3,0.273,1.0,0.429,0.667,0.1071
+External: pyspellchecker library,correct sentence,8,0,0.0,0.0,0.0,,0.0
+Proposed: context-aware hybrid,non-word error,8,8,1.0,1.0,1.0,1.0,0.0
+Proposed: context-aware hybrid,real-word error,8,8,1.0,0.5,0.667,0.5,0.0
+Proposed: context-aware hybrid,multiple errors,8,21,1.0,1.0,1.0,0.857,0.0
+Proposed: context-aware hybrid,ambiguous candidates,8,8,1.0,1.0,1.0,0.75,0.0
+Proposed: context-aware hybrid,proper noun / domain term,8,3,0.5,0.667,0.571,0.333,0.0
+Proposed: context-aware hybrid,correct sentence,8,0,0.0,0.0,0.0,,0.0

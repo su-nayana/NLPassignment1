@@ -1,0 +1,45 @@
+Task-B performance  proposed: {'precision': 0.833, 'recall': 0.75, 'f1': 0.789, 'correction_accuracy': 0.5, 'false_correction_rate': 0.0061, 'abstention_rate': 1.0}
+Task-B performance  baseline: {'precision': 0.556, 'recall': 0.5, 'f1': 0.526, 'correction_accuracy': 0.312, 'false_correction_rate': 0.0307}
+Outcomes: Counter({'correct': 8, 'MISSED error': 5, 'right suggestion, not applied': 3, 'wrong': 2, 'FALSE ALARM (flagged correct word) but kept': 2, 'appropriate abstention': 2, 'FALSE ALARM (flagged correct word) and changed': 1})
+
+ Task B set (28 sentences)
+  n_decisions                                S1=18      S2=18     
+  n_lexical_ties                             S1=7       S2=7      
+  faithfulness_primary_factor_%              S1=22.2    S2=100.0  
+  faithfulness_ablation_flip_%               S1=31.2    S2=62.5   
+  recommended_is_lexically_best_%            S1=50.0    S2=50.0   
+  claims_verified_%                          S1=100.0   S2=100.0  
+  contextual_relevance_%                     S1=0.0     S2=94.4   
+  linguistic_correctness_%                   S1=100.0   S2=100.0  
+  consistency_with_decision_%                S1=100.0   S2=100.0  
+  discriminates_competing_candidates_%       S1=44.4    S2=88.9   
+  TIES_discriminates_%                       S1=0.0     S2=71.4   
+  TIES_faithfulness_primary_%                S1=0.0     S2=100.0  
+  mean_explanation_words                     S1=68.9    S2=131.1  
+
+ Pooled Task A + B (76 sentences)
+  n_decisions                                S1=63      S2=63     
+  n_lexical_ties                             S1=18      S2=18     
+  faithfulness_primary_factor_%              S1=47.6    S2=100.0  
+  faithfulness_ablation_flip_%               S1=33.3    S2=59.3   
+  recommended_is_lexically_best_%            S1=66.7    S2=66.7   
+  claims_verified_%                          S1=100.0   S2=100.0  
+  contextual_relevance_%                     S1=0.0     S2=87.3   
+  linguistic_correctness_%                   S1=100.0   S2=100.0  
+  consistency_with_decision_%                S1=100.0   S2=100.0  
+  discriminates_competing_candidates_%       S1=58.7    S2=96.8   
+  TIES_discriminates_%                       S1=0.0     S2=88.9   
+  TIES_faithfulness_primary_%                S1=11.1    S2=100.0  
+  mean_explanation_words                     S1=62.3    S2=119.4  
+
+Perturbation:
+ P1 wether A:auto_correctweather (top weather, exp weather) | B:auto_correctwhether (top whether, exp whether) expl_changed=True
+ P2 ther   A:auto_correctThere   (top There, exp there) | B:auto_correcttheir   (top their, exp their) expl_changed=True
+ P3 sea    A:auto_correctsee     (top see, exp see) | B:not flagged sea     (top None, exp sea) expl_changed=True
+ P4 then   A:auto_correctthan    (top than, exp than) | B:not flagged then    (top None, exp then) expl_changed=True
+ P5 Their  A:not flagged Their   (top None, exp They're) | B:not flagged Their   (top None, exp Their) expl_changed=False
+ P6 affect A:auto_correcteffect  (top effect, exp effect) | B:not flagged affect  (top None, exp affect) expl_changed=True
+ P7 from   A:not flagged from    (top None, exp form) | B:not flagged from    (top None, exp from) expl_changed=False
+ P8 bord   A:uncertain   bord    (top board, exp board) | B:uncertain   bord    (top board, exp bored) expl_changed=True
+
+Failure counts: {'wrong_but_convincing': 4, 'explanation_not_faithful': 35, 'recommendation_with_insufficient_evidence': 6}

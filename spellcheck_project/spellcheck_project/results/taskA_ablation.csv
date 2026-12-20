@@ -1,0 +1,7 @@
+variant,precision,recall,f1,correction_accuracy,false_correction_rate,false_alarm_rate,sentence_preservation,TP,FP,FN
+Full system,0.956,0.896,0.925,0.771,0.0,0.0064,1.0,43,2,5
+"- contextual evidence (ctx_scale=0, no real-word detection)",0.947,0.75,0.837,0.5,0.0,0.0064,1.0,36,2,12
+- real-word detection,0.947,0.75,0.837,0.625,0.0,0.0064,1.0,36,2,12
+"- abstention (always correct: theta=0, delta=0)",0.956,0.896,0.925,0.833,0.0,0.0064,1.0,43,2,5
+- phonetic similarity (alpha_edit=1),0.956,0.896,0.925,0.771,0.0,0.0064,1.0,43,2,5
+- domain lexicon,0.86,0.896,0.878,0.771,0.0,0.0224,1.0,43,7,5

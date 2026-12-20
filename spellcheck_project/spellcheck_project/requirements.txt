@@ -1,0 +1,8 @@
+flask>=3.0
+nltk>=3.8
+wordfreq>=3.0
+jellyfish>=1.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pyspellchecker>=0.8   # ONLY used as an external comparison baseline in experiments/

@@ -1,0 +1,17 @@
+# Domain lexicon: valid technical terms / abbreviations that are NOT in a general English dictionary.
+# One term per line (lower case). Extend freely; the checker reloads it at start-up.
+# --- NLP / ML / computing ---
+tokenization tokenizer tokenizers lemmatization lemmatizer stemmer stemming embeddings embedding
+backpropagation hyperparameter hyperparameters transformer transformers bert gpt lstm rnn cnn nlp
+pytorch tensorflow keras sklearn numpy pandas scikit kubernetes docker github gitlab api apis
+json html css javascript python flask django backend frontend frontends dataset datasets
+preprocessing postprocessing unigram bigram trigram ngram ngrams perplexity corpus corpora
+smartphone smartphones website websites email emails online offline login username app apps
+wifi bluetooth gpu gpus cpu cpus ram ssd url urls http https sql nosql linux ubuntu
+# --- medicine / health ---
+paracetamol ibuprofen amoxicillin metformin insulin hypertension hypotension tachycardia bradycardia
+ecg ecgs mri ct covid hba1c antibiotic antibiotics analgesic dyspnea
+# --- education / misc technical ---
+mitochondria photosynthesis calculus eigenvalue eigenvalues eigenvector
+# --- common abbreviations / titles ---
+dr mr mrs ms prof vs etc eg ie approx
